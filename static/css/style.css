@@ -1,0 +1,13 @@
+/* Custom styles for password strength checker */
+
+body {
+    background-image: url('/static/cybersecurity-concept-collage-design.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+}
+#strengthMeter {
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
